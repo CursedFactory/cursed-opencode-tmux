@@ -1,0 +1,18 @@
+{
+  "name": "cursed-opencode-tmux",
+  "version": "0.0.1",
+  "description": "OpenCode plugin scaffold for tmux-backed sessions",
+  "type": "module",
+  "module": "index.ts",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.1.51"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.3"
+  }
+}

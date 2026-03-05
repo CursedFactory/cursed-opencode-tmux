@@ -1,0 +1,20 @@
+services:
+  test:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/workspace/cursed-opencode-tmux
+      - opencode_data:/data
+    environment:
+      - OPENCODE_CONFIG=/workspace/cursed-opencode-tmux/docker/opencode.test.json
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OPENROUTER_APIKEY=${OPENROUTER_APIKEY:-}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
+      # Add other provider env vars as needed
+    working_dir: /workspace/cursed-opencode-tmux
+    command: ["sleep", "infinity"]
+
+volumes:
+  opencode_data:
